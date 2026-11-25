@@ -50,7 +50,8 @@
     "CITATION.cff",
     "REUSE.toml",
     "src/Runtime/NotificationSources.php",
-    "database/migrations/2026_11_18_000001_add_object_and_resolution_to_larena_notifications_table.php"
+    "database/migrations/2026_11_18_000001_add_object_and_resolution_to_larena_notifications_table.php",
+    "scripts/check-delivery-manifest.php"
   ],
   "forbidden_files": [
     "src/Channels/*",
